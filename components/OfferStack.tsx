@@ -1,0 +1,81 @@
+import React from 'react';
+
+const OfferStack: React.FC = () => {
+    return (
+        <section className="relative py-24 bg-background border-t border-white/5">
+            <div className="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-6xl">
+                <div className="text-center mb-16">
+                    <h2 className="text-4xl md:text-5xl font-serif font-bold tracking-tight text-white mb-6">
+                        We keep things simple.
+                    </h2>
+                    <p className="text-xl text-white/70">
+                        Choose the package that fits your current operation.
+                    </p>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
+                    {/* Package A */}
+                    <div className="bg-surface-elevated/40 backdrop-blur-md rounded-3xl p-8 lg:p-10 border border-white/5 ring-1 ring-white/5 flex flex-col transition-all hover:shadow-lg hover:bg-surface-elevated/60">
+                        <h3 className="text-2xl font-serif font-bold text-white mb-2">Package A</h3>
+                        <p className="text-crimson font-medium mb-8">Email Only Lead Burst</p>
+
+                        <ul className="space-y-4 mb-10 flex-1">
+                            {[
+                                'Lead list and targeting for your specific Houston service area.',
+                                '3 angle email sequences tested to convert.',
+                                'Sending and optimization handled entirely through Instantly.',
+                                'Daily inbox management to turn replies into booked calls.',
+                                'Weekly report: sent, replies, positive replies, and booked calls.'
+                            ].map((feature, i) => (
+                                <li key={i} className="flex gap-3 text-white/70 text-sm">
+                                    <svg className="w-5 h-5 text-crimson flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>{feature}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+
+                    {/* Package B */}
+                    <div className="bg-surface-elevated/60 backdrop-blur-xl rounded-3xl p-8 lg:p-10 border border-crimson/50 ring-1 ring-crimson/30 relative flex flex-col shadow-crimson-glow hover:bg-surface-elevated/80 transition-colors">
+                        <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-crimson text-white text-sm font-bold px-4 py-1.5 rounded-full shadow-md">
+                            Primary Offer
+                        </div>
+                        <h3 className="text-2xl font-serif font-bold text-white mb-2">Package B</h3>
+                        <p className="text-crimson font-medium mb-8">Full HVAC Lead Engine</p>
+
+                        <p className="text-white font-medium mb-4 text-sm">Includes everything in Package A, plus:</p>
+
+                        <ul className="space-y-4 mb-10 flex-1">
+                            {[
+                                'A targeted landing page built specifically to convert estimate requests.',
+                                'Automated follow up pipeline and booking system.',
+                                'Calendar integration directly for estimate scheduling.',
+                                'Reporting dashboard tied directly to your ROI.'
+                            ].map((feature, i) => (
+                                <li key={i} className="flex gap-3 text-white/80 text-sm">
+                                    <svg className="w-5 h-5 text-crimson flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>{feature}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+
+                <div className="mt-16 text-center flex justify-center">
+                    <a href="https://calendly.com/tylertejral/hvac-revenue-gap-audit" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center gap-2 rounded-full bg-crimson px-8 py-4 text-base font-bold text-white transition-all duration-300 hover:bg-crimson-dark shadow-crimson-glow hover:shadow-amethyst-glow hover:scale-[1.03] active:scale-[0.98] border border-crimson/50">
+                        Book Your Free 30-Minute HVAC Revenue Gap Audit
+                        <svg className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+export default OfferStack;

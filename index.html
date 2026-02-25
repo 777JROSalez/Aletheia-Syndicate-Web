@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clarity Digital | Crimson Night</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #0A0510;
+            --color-crimson: #D2344D;
+            --color-crimson-dark: #8B1E31;
+            --color-amethyst: #9765C0;
+            --color-plum: #2B1B3D;
+            --color-gold: #D4A777;
+            --color-background: #0A0510;
+            --color-surface: #130B1C;
+            --color-surface-elevated: #1D112A;
+            --color-text-primary: #FAFAFA;
+            --color-text-soft: rgba(250, 250, 250, 0.75);
+            --glow-crimson: rgba(210, 52, 77, 0.45);
+            --glow-amethyst: rgba(151, 101, 192, 0.35);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text-primary);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+
+        .text-gradient-crimson {
+            background: linear-gradient(90deg, var(--color-crimson), var(--color-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-amethyst {
+            background: linear-gradient(90deg, var(--color-amethyst), var(--color-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .grad-crimson-dark {
+            background: linear-gradient(120deg, var(--color-crimson-dark), var(--color-crimson));
+        }
+
+        .bg-mesh-amethyst {
+            background: radial-gradient(circle at 50% 0%, var(--color-plum) 0%, transparent 60%);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--color-background);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-surface-elevated);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-crimson);
+        }
+
+        /* Hero float animation */
+        @keyframes heroFloat {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0.3deg);
+            }
+
+            33% {
+                transform: translateY(-12px) rotate(-0.3deg);
+            }
+
+            66% {
+                transform: translateY(-6px) rotate(0.2deg);
+            }
+        }
+
+        /* Hide scrollbar utility */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Fade-in-up for scroll-triggered elements */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: 'var(--color-primary)',
+                        crimson: {
+                            DEFAULT: 'var(--color-crimson)',
+                            dark: 'var(--color-crimson-dark)',
+                        },
+                        amethyst: 'var(--color-amethyst)',
+                        plum: 'var(--color-plum)',
+                        gold: 'var(--color-gold)',
+                        background: 'var(--color-background)',
+                        surface: {
+                            DEFAULT: 'var(--color-surface)',
+                            elevated: 'var(--color-surface-elevated)',
+                        },
+                        text: {
+                            primary: 'var(--color-text-primary)',
+                            soft: 'var(--color-text-soft)',
+                        }
+                    },
+                    boxShadow: {
+                        'crimson-glow': '0 0 40px var(--glow-crimson)',
+                        'amethyst-glow': '0 0 40px var(--glow-amethyst)',
+                        'glass-inset': 'inset 0 1px 0 0 rgba(255, 255, 255, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
