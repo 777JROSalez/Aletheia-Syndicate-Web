@@ -7,7 +7,7 @@ const Qualifications: React.FC = () => {
                 <div className="grid gap-12 lg:grid-cols-2 items-center">
                     <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 hidden lg:block">
                         <img
-                            src="https://images.unsplash.com/photo-1517409252309-84724a4d6fcc?auto=format&fit=crop&q=80&w=2670"
+                            src="/hvac-trucks.png"
                             alt="Two HVAC trucks parked next to each other"
                             className="w-full h-[500px] object-cover"
                         />

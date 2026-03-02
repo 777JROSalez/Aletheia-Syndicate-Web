@@ -2,12 +2,15 @@ import React, { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import TechStackStrip from './components/TechStackStrip';
 import PainSection from './components/PainSection';
+import ComparisonTable from './components/ComparisonTable';
 import PromiseSection from './components/PromiseSection';
 import HowItWorks from './components/HowItWorks';
 import HvacMoney from './components/HvacMoney';
 import OfferStack from './components/OfferStack';
 import Pricing from './components/Pricing';
+import AuthorityBlock from './components/AuthorityBlock';
 import Qualifications from './components/Qualifications';
 import Guarantee from './components/Guarantee';
 import ProofSection from './components/ProofSection';
@@ -66,48 +69,75 @@ const HomePage: React.FC = () => {
       <Header />
 
       <main>
+        {/* 1. Hero */}
         <Hero />
 
+        {/* 2. Tech stack credibility strip */}
+        <div className="fade-up">
+          <TechStackStrip />
+        </div>
+
+        {/* 3. Pain — the shoulder season problem */}
         <div className="fade-up">
           <PainSection />
         </div>
 
+        {/* 4. Us vs. Them comparison — sharpen the contrast */}
+        <div className="fade-up">
+          <ComparisonTable />
+        </div>
+
+        {/* 5. Promise — predictability statement */}
         <div className="fade-up">
           <PromiseSection />
         </div>
 
+        {/* 6. How It Works — mechanism with Lead Gen Diagram */}
         <div className="fade-up">
           <HowItWorks />
         </div>
 
+        {/* 7. HVAC Money — industry logic alignment */}
         <div className="fade-up">
           <HvacMoney />
         </div>
 
+        {/* 8. Offer Stack — packages + Automation Diagram */}
         <div className="fade-up">
           <OfferStack />
         </div>
 
+        {/* 9. Pricing */}
         <div className="fade-up">
           <Pricing />
         </div>
 
+        {/* 10. Authority Block — founder credibility before the filter */}
+        <div className="fade-up">
+          <AuthorityBlock />
+        </div>
+
+        {/* 11. Qualifications — the filter */}
         <div className="fade-up">
           <Qualifications />
         </div>
 
+        {/* 12. Guarantee — risk reversal */}
         <div className="fade-up">
           <Guarantee />
         </div>
 
+        {/* 13. Proof — case study + screenshots + testimonial */}
         <div className="fade-up">
           <ProofSection />
         </div>
 
+        {/* 14. FAQ */}
         <div className="fade-up">
           <FaqSection />
         </div>
 
+        {/* 15. Final CTA */}
         <div className="fade-up">
           <MegaCta />
         </div>
