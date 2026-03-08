@@ -9,6 +9,7 @@ import PromiseSection from './components/PromiseSection';
 import HowItWorks from './components/HowItWorks';
 import HvacMoney from './components/HvacMoney';
 import OfferStack from './components/OfferStack';
+import ThreeNumbers from './components/ThreeNumbers';
 import Pricing from './components/Pricing';
 import AuthorityBlock from './components/AuthorityBlock';
 import Qualifications from './components/Qualifications';
@@ -102,9 +103,14 @@ const HomePage: React.FC = () => {
           <HvacMoney />
         </div>
 
-        {/* 8. Offer Stack — packages + Automation Diagram */}
+        {/* 8. Offer Stack — packages */}
         <div className="fade-up">
           <OfferStack />
+        </div>
+
+        {/* 8b. Three Numbers — revenue education carousel */}
+        <div className="fade-up">
+          <ThreeNumbers />
         </div>
 
         {/* 9. Pricing */}

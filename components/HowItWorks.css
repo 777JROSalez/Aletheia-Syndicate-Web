@@ -1,0 +1,317 @@
+/* ==================================================================
+   HowItWorks.css
+   Visual walkthrough carousel — mirrors TestimonialsCarousel patterns,
+   aligned to Aletheia Syndicate design system CSS variables.
+================================================================== */
+
+/* ── Section wrapper ───────────────────────────── */
+.hiw-section {
+    position: relative;
+    padding: 6rem 1rem;
+    background: var(--color-background);
+    overflow: hidden;
+}
+
+/* Ambient glow behind section */
+.hiw-bg-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 70% 50% at 50% 20%, rgba(151, 101, 192, 0.07) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 40% at 50% 80%, rgba(220, 20, 60, 0.05) 0%, transparent 65%);
+    z-index: 0;
+}
+
+/* ── Section header ────────────────────────────── */
+.hiw-header {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.hiw-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-crimson);
+    margin-bottom: 0.85rem;
+}
+
+.hiw-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: #fafafa;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hiw-heading-break {
+    display: block;
+}
+
+.hiw-sub {
+    color: rgba(250, 250, 250, 0.45);
+    font-size: 1rem;
+    max-width: 40rem;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* ── Carousel outer: arrows flanking the slide ─── */
+.hiw-carousel-outer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0 0.5rem;
+}
+
+/* ── Navigation arrow buttons ──────────────────── */
+.hiw-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 3.75rem;
+    height: 3.75rem;
+    border-radius: 50%;
+    border: 1px solid rgba(210, 52, 77, 0.35);
+    background: rgba(13, 7, 20, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: rgba(250, 250, 250, 0.75);
+    cursor: pointer;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.2s ease;
+    position: relative;
+    z-index: 10;
+}
+
+.hiw-nav svg {
+    width: 1.6rem;
+    height: 1.6rem;
+    stroke-width: 2.5;
+}
+
+.hiw-nav:hover:not(:disabled) {
+    background: rgba(210, 52, 77, 0.15);
+    border-color: var(--color-crimson);
+    color: #fafafa;
+    box-shadow:
+        0 0 0 1px rgba(210, 52, 77, 0.4),
+        0 0 24px rgba(210, 52, 77, 0.2);
+    transform: scale(1.07);
+}
+
+.hiw-nav:active:not(:disabled) {
+    transform: scale(0.97);
+}
+
+.hiw-nav:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* ── Slide track ───────────────────────────────── */
+.hiw-track {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* Slide animation states */
+.hiw-track--enter {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.hiw-track--exit-right {
+    opacity: 0;
+    transform: translateX(-2%);
+}
+
+.hiw-track--exit-left {
+    opacity: 0;
+    transform: translateX(2%);
+}
+
+/* ── Step label row ────────────────────────────── */
+.hiw-step-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    align-self: flex-start;
+}
+
+.hiw-step-number {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(212, 175, 55, 0.75);
+}
+
+.hiw-step-of {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(250, 250, 250, 0.2);
+}
+
+/* ── Step title ────────────────────────────────── */
+.hiw-step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-weight: 700;
+    color: #fafafa;
+    line-height: 1.3;
+    text-align: center;
+    max-width: 680px;
+    margin: 0;
+}
+
+/* ── Image frame ───────────────────────────────── */
+.hiw-image-frame {
+    position: relative;
+    width: 100%;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-shadow:
+        0 0 0 1px rgba(212, 175, 55, 0.1),
+        0 0 60px rgba(220, 20, 60, 0.1),
+        0 40px 80px rgba(0, 0, 0, 0.55);
+}
+
+/* Radial glow sitting behind the image */
+.hiw-image-glow {
+    position: absolute;
+    inset: -2rem;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(ellipse 70% 60% at 50% 50%,
+            rgba(151, 101, 192, 0.18) 0%,
+            transparent 70%);
+}
+
+.hiw-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Bottom vignette to blend the image edge into dark bg */
+.hiw-image-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to bottom,
+            transparent 60%,
+            rgba(8, 4, 18, 0.25) 100%);
+}
+
+/* ── Caption ───────────────────────────────────── */
+.hiw-caption {
+    font-size: 1rem;
+    color: rgba(250, 250, 250, 0.55);
+    line-height: 1.75;
+    text-align: center;
+    max-width: 640px;
+    margin: 0;
+}
+
+/* ── Dot indicators ────────────────────────────── */
+.hiw-dots {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    padding: 0 1rem;
+}
+
+.hiw-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.18);
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.25s ease, transform 0.25s ease, width 0.25s ease;
+    flex-shrink: 0;
+}
+
+.hiw-dot--active {
+    background: var(--color-crimson);
+    width: 1.5rem;
+    border-radius: 999px;
+    transform: none;
+}
+
+.hiw-dot:hover:not(.hiw-dot--active) {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.2);
+}
+
+/* ── Responsive ────────────────────────────────── */
+@media (max-width: 768px) {
+    .hiw-carousel-outer {
+        gap: 0.75rem;
+    }
+
+    .hiw-nav {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .hiw-nav svg {
+        width: 1.3rem;
+        height: 1.3rem;
+    }
+
+    .hiw-heading-break {
+        display: inline;
+    }
+}
+
+@media (max-width: 480px) {
+    .hiw-section {
+        padding: 4rem 0.75rem;
+    }
+
+    .hiw-carousel-outer {
+        gap: 0.5rem;
+        padding: 0;
+    }
+
+    .hiw-nav {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .hiw-nav svg {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+}
