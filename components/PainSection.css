@@ -1,0 +1,157 @@
+/* ============================================================
+   PainSection.css
+   Pain / Problem section — financially sharp shoulder-season copy
+   ============================================================ */
+
+.pain-section {
+    position: relative;
+    padding: 6rem 0;
+    background: var(--color-background, #0d0d14);
+    overflow: hidden;
+}
+
+/* Subtle top gradient accent */
+.pain-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right,
+            transparent,
+            var(--color-amethyst, #9b59b6) 40%,
+            var(--color-plum, #6c3483) 60%,
+            transparent);
+    opacity: 0.5;
+}
+
+/* ── Container ─────────────────────────────────────────────── */
+.pain-container {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 56rem;
+    /* 896px — narrow enough to feel editorial */
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* ── Header block ──────────────────────────────────────────── */
+.pain-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pain-eyebrow {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-amethyst, #9b59b6);
+    margin: 0;
+}
+
+.pain-heading {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-family: var(--font-serif, Georgia, serif);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--color-white, #ffffff);
+    margin: 0;
+}
+
+.pain-subheadline {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.65);
+    max-width: 42rem;
+    margin: 0;
+}
+
+/* ── Bullet list ───────────────────────────────────────────── */
+.pain-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.pain-bullet-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    transition: background 0.2s ease;
+}
+
+.pain-bullet-item:last-child {
+    border-bottom: none;
+}
+
+.pain-bullet-item:hover {
+    background: rgba(155, 89, 182, 0.06);
+}
+
+.pain-bullet-icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+    /* optical alignment with first line of text */
+    line-height: 1;
+}
+
+.pain-bullet-text {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+/* ── Fear-of-inaction block ────────────────────────────────── */
+.pain-inaction {
+    border-left: 3px solid var(--color-amethyst, #9b59b6);
+    padding: 1.25rem 1.5rem;
+    background: rgba(155, 89, 182, 0.07);
+    border-radius: 0 0.75rem 0.75rem 0;
+}
+
+.pain-inaction-text {
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    margin: 0;
+}
+
+/* ── Responsive ────────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .pain-section {
+        padding: 4rem 0;
+    }
+
+    .pain-container {
+        gap: 2.25rem;
+    }
+
+    .pain-bullet-item {
+        padding: 1rem 1.125rem;
+    }
+
+    .pain-inaction {
+        padding: 1rem 1.125rem;
+    }
+
+    .pain-inaction-text {
+        font-size: 1rem;
+    }
+}

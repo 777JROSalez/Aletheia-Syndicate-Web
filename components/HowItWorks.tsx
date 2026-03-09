@@ -15,57 +15,57 @@ interface WalkthroughStep {
 const STEPS: WalkthroughStep[] = [
     {
         number: '01',
-        title: 'How Most HVAC Companies Get Customers Today',
+        title: 'Step 1 — Targeted Homeowner Identification',
         imageSrc: '/hiw-step1-current-channels.png',
         imageAlt:
-            'Diagram showing HVAC companies relying on referrals, Google Search, HomeAdvisor, Yelp, past customers, and social media — sources they do not control',
+            'Data map showing homeowner targeting filters: property age, square footage, zip code, and estimated HVAC system age used to build a qualified prospect list',
         caption:
-            'Most HVAC companies rely on referrals, search platforms, and lead marketplaces they do not control. This creates unpredictable lead flow and inconsistent work schedules.',
+            'We do not pull random contact lists. We build a targeted prospect list of homeowners in your service area — filtered by property age, square footage, and estimated HVAC system age. Every outreach starts with a qualified lead, not a cold guess.',
     },
     {
         number: '02',
-        title: 'The Real Revenue Problem',
+        title: 'Step 2 — Personalized Cold Email, Not a Blast',
         imageSrc: '/hiw-step2-real-problem.png',
         imageAlt:
-            'Diagram showing seasonal swings, leaking pipelines, technicians sitting idle, and empty service calendars representing lost HVAC revenue',
+            'Email personalization diagram showing prospect name, property address, and HVAC-specific pain point inserted into each message automatically',
         caption:
-            'Every empty service slot represents lost revenue. Slow weeks, seasonal swings, and expensive lead platforms create instability for HVAC companies.',
+            'This is not a blast-and-pray email tool. Each message is personalized — prospect name, local context, and a specific HVAC pain point relevant to their home. Messages are sent in sequences with built-in spacing so they land in inboxes, not spam folders.',
     },
     {
         number: '03',
-        title: 'The HVAC Lead Engine',
+        title: 'Step 3 — Automated Follow-Up Sequences',
         imageSrc: '/hiw-step3-lead-engine.png',
         imageAlt:
-            'Four-stage diagram: Lead Identification & Enrichment, Personalized Cold Email Outreach, Reply & Booking Management, New HVAC Jobs',
+            'Automation flowchart showing three follow-up touchpoints sent over 10 days, with branching paths based on whether the prospect opened, replied, or ignored the email',
         caption:
-            'Our system identifies homeowners, launches personalized outreach, manages replies, and converts conversations into service opportunities.',
+            'Most replies come after the second or third touchpoint — not the first. The system runs a structured follow-up sequence automatically. No manual chasing. No dropped leads. Each touchpoint is spaced correctly and triggered on schedule.',
     },
     {
         number: '04',
-        title: 'The Opportunity Math',
+        title: 'Step 4 — AI Reply Detection & CRM Routing',
         imageSrc: '/hiw-step4-opportunity-math.png',
         imageAlt:
-            'Funnel diagram showing 1,000 outreach emails turning into replies, conversations, appointments, and 2–4 completed HVAC jobs worth $5,000–$12,000 each',
+            'AI classification diagram showing replies sorted into categories: interested, not interested, already booked, and auto-forward to CRM with owner notification',
         caption:
-            'Even a small number of booked appointments can produce significant revenue. HVAC installs often range between $5,000 and $12,000.',
+            'When a prospect replies, AI classifies the intent — interested, not now, or already served. Positive replies are flagged, routed into your pipeline, and tracked. You get notified so no warm conversation goes cold sitting in an inbox.',
     },
     {
         number: '05',
-        title: 'The Predictable HVAC Pipeline',
+        title: 'Step 5 — Pipeline Visibility & Conversation Tracking',
         imageSrc: '/hiw-step5-predictable-pipeline.png',
         imageAlt:
-            'Pipeline diagram showing diversified lead sources feeding into consistent service calls and full technician schedules',
+            'Pipeline dashboard showing conversation stages: contacted, replied, estimate scheduled, job booked — with counts and revenue at each stage',
         caption:
-            'Instead of depending on unpredictable referrals, the system creates a consistent flow of opportunities that keeps trucks running and technicians booked.',
+            'Every conversation has a status. You can see exactly how many prospects were contacted, how many replied, how many estimates are scheduled, and how many jobs are booked. This is not marketing — it is a measurable pipeline installed inside your business.',
     },
     {
         number: '06',
-        title: 'From Volatile Leads to Predictable Growth',
+        title: 'Step 6 — Conversations Become Booked Jobs',
         imageSrc: '/hiw-step6-revenue-engine.png',
         imageAlt:
-            'Full revenue engine diagram: volatile lead sources transition to the HVAC Lead Engine system, delivering a predictable pipeline and revenue growth',
+            'Full pipeline diagram: targeted homeowner list flows through personalized outreach, automated follow-up, AI reply detection, CRM routing, and converts into estimate appointments and booked HVAC jobs',
         caption:
-            'The goal is simple: replace unstable lead sources with a structured system that generates predictable service conversations and revenue growth.',
+            'Warm replies become estimate calls. Estimate calls become booked installations. One outreach run to 1,000 homeowners, at typical HVAC response rates, can produce 2 to 4 booked jobs — each worth $5,000 to $12,000. Even a small lift in booked estimates can cover the full 3-month investment in a single week.',
     },
 ];
 
@@ -119,12 +119,12 @@ const HowItWorks: React.FC = () => {
 
             {/* Section header */}
             <div className="hiw-header fade-up">
-                <p className="hiw-eyebrow">The Mechanism</p>
+                <p className="hiw-eyebrow">The Pipeline Installation</p>
                 <h2 className="hiw-heading">
                     How the HVAC Lead Engine<br className="hiw-heading-break" /> Actually Works
                 </h2>
                 <p className="hiw-sub">
-                    A step-by-step breakdown of how we turn targeted outreach into booked HVAC jobs and predictable monthly revenue.
+                    This is not a blast-and-pray email tool. It is a pipeline installation — six coordinated steps that identify prospects, run personalized outreach, detect positive replies, route them into your CRM, and turn conversations into booked estimate opportunities.
                 </p>
             </div>
 
@@ -205,6 +205,51 @@ const HowItWorks: React.FC = () => {
                         }}
                     />
                 ))}
+            </div>
+
+            {/* Post-mechanism CTA */}
+            <div className="hiw-post-cta">
+                <div className="hiw-post-cta-roi">
+                    <div className="hiw-roi-block">
+                        <span className="hiw-roi-number">1,000</span>
+                        <span className="hiw-roi-label">Homeowners Targeted</span>
+                    </div>
+                    <div className="hiw-roi-arrow" aria-hidden="true">→</div>
+                    <div className="hiw-roi-block">
+                        <span className="hiw-roi-number">2–4</span>
+                        <span className="hiw-roi-label">Booked Estimate Jobs</span>
+                    </div>
+                    <div className="hiw-roi-arrow" aria-hidden="true">→</div>
+                    <div className="hiw-roi-block">
+                        <span className="hiw-roi-number">$10K–$48K</span>
+                        <span className="hiw-roi-label">Potential Revenue Added</span>
+                    </div>
+                </div>
+                <p className="hiw-post-cta-note">
+                    HVAC installs typically range from $5,000 to $12,000 per job. Even a single booked estimate — from one outreach run — can cover a meaningful portion of the 3-month investment. Most clients see full cost recovery before the engagement ends.
+                </p>
+                <p className="hiw-eyebrow" style={{ marginBottom: '1rem' }}>Ready to see your specific numbers?</p>
+                <h3 className="hiw-post-cta-heading">
+                    Book a Free 30-Minute Revenue Gap Audit
+                </h3>
+                <p className="hiw-post-cta-sub">
+                    We will map your current lead sources, calculate where revenue is leaking, and show you exactly what a deployed pipeline looks like for your service area — before you commit to anything.
+                </p>
+                <a
+                    href="https://calendly.com/tylertejral/hvac-revenue-gap-audit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hiw-cta-btn"
+                    id="hiw-audit-cta"
+                >
+                    Show Me My Pipeline Numbers
+                    <svg className="hiw-cta-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+                <p className="hiw-post-cta-fine">
+                    No pitch. No pressure. Just a diagnostic built around your market.
+                </p>
             </div>
 
         </section>

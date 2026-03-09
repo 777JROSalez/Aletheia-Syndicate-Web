@@ -55,12 +55,18 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg md:text-xl text-white/60 max-w-lg leading-relaxed">
-              Aletheia Syndicate builds and runs done-for-you lead systems for HVAC companies by combining a high converting website, cold email campaigns, and automated pipelines that deliver 22 to 40 booked estimates a month on a math backed guarantee.
+              We put 22 to 40 booked HVAC estimates on your calendar every month — exclusive to your Houston service area, on a math-backed guarantee. We handle the outreach, follow-up, and booking. You show up and close.
             </p>
+
+            {/* CTA pre-frame — diagnostic framing */}
+            <div className="text-sm text-white/50 leading-relaxed space-y-1">
+              <p>In 30 minutes, we map your service area, look at your current lead flow, and run the numbers on what this system produces for your trucks.</p>
+              <p>You leave with a revenue-gap map and a clear deployment path — whether we work together or not.</p>
+            </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="https://calendly.com/tylertejral/hvac-revenue-gap-audit" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center gap-2 rounded-full bg-crimson px-8 py-4 text-base font-bold text-white transition-all duration-300 hover:bg-crimson-dark shadow-crimson-glow hover:shadow-amethyst-glow hover:scale-[1.03] active:scale-[0.98] border border-crimson/50">
-                Book Your Free 30-Minute HVAC Revenue Gap Audit
+                Get My Free Revenue Gap Audit
                 <svg className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
@@ -84,8 +90,8 @@ const Hero: React.FC = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-plum/90 via-plum/30 to-transparent flex flex-col justify-end p-8">
                 <div className="text-white border-l-2 border-gold pl-4">
-                  <p className="font-serif font-bold text-xl">Ready for the shoulder season.</p>
-                  <p className="text-sm text-gold/80 uppercase tracking-widest mt-1">Keep your trucks running.</p>
+                  <p className="font-serif font-bold text-xl">March shoulder-season is here.</p>
+                  <p className="text-sm text-gold/80 uppercase tracking-widest mt-1">Idle trucks can mean thousands in missed revenue each week.</p>
                 </div>
               </div>
             </div>

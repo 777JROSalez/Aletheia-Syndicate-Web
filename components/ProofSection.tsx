@@ -8,15 +8,17 @@ import TestimonialsCarousel from './TestimonialsCarousel';
 const DASHBOARDS = [
     {
         src: '/dashboard-instantly.png',
-        alt: 'Instantly.ai outreach campaign analytics showing 38.4% open rate and 23 HVAC opportunities',
-        label: 'Outreach Analytics — Instantly.ai',
-        badge: 'Email System',
+        alt: 'Instantly.ai outreach campaign showing 38.4% open rate, 340 contacts reached, 23 HVAC estimate opportunities generated',
+        label: 'Outreach System — Instantly.ai',
+        badge: 'Email Outreach',
+        caption: '340 contacts reached · 38.4% open rate · 23 estimate opportunities generated',
     },
     {
         src: '/dashboard-ghl.png',
-        alt: 'GoHighLevel CRM pipeline showing 64 booked appointments and $38.4K won revenue',
-        label: 'Pipeline Dashboard — GoHighLevel CRM',
-        badge: 'CRM',
+        alt: 'GoHighLevel CRM pipeline showing 64 booked appointments and $38.4K in closed revenue from HVAC estimates',
+        label: 'Booked Pipeline — GoHighLevel CRM',
+        badge: 'CRM Pipeline',
+        caption: '64 confirmed appointments · $38.4K in tracked closed revenue',
     },
 ];
 
@@ -28,13 +30,15 @@ const ProofSection: React.FC = () => {
                 {/* Section Header */}
                 <div className="text-center mb-16">
                     <p className="text-crimson text-sm font-bold uppercase tracking-[0.15em] mb-3">
-                        Proof of work
+                        Verified Results
                     </p>
                     <h2 className="text-4xl md:text-5xl font-serif font-bold tracking-tight text-white">
-                        The Results
+                        Booked Estimates. Real Installs. Trackable Revenue.
                     </h2>
-                    <p className="mt-4 text-white/50 text-base max-w-xl mx-auto leading-relaxed">
-                        Real campaign data from the systems we run — not stock screenshots.
+                    <p className="mt-4 text-white/50 text-base max-w-2xl mx-auto leading-relaxed">
+                        These are live dashboards from systems we operate — not mockups or stock images.
+                        The CRM pipeline shows confirmed booked appointments and closed revenue, directly
+                        attributed to outreach this system generated.
                     </p>
                 </div>
 
@@ -64,6 +68,10 @@ const ProofSection: React.FC = () => {
                                 />
                                 {/* Subtle bottom fade so it blends into the card */}
                                 <div className="absolute bottom-0 inset-x-0 h-8 bg-gradient-to-t from-surface/60 to-transparent pointer-events-none" />
+                            </div>
+                            {/* Caption below screenshot */}
+                            <div className="px-4 py-3 border-t border-white/8 bg-white/2">
+                                <p className="text-white/40 text-xs leading-relaxed">{dash.caption}</p>
                             </div>
                         </div>
                     ))}

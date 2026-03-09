@@ -13,20 +13,24 @@ const Guarantee: React.FC = () => {
                 </div>
 
                 <h2 className="text-3xl md:text-5xl font-serif font-black tracking-tight text-white mb-8 uppercase tracking-wide">
-                    The Math-Backed Guarantee
+                    If We Don't Hit 22 Booked Estimates In Your First 30 Days, We Keep Working For Free Until We Do.
                 </h2>
 
                 <div className="text-2xl md:text-3xl text-gold font-bold mb-6">
-                    If we do not hit 22 booked estimates in 30 days, we work for free until we do.
+                    No renegotiation. No new contract. No bill.
                 </div>
 
-                <p className="text-xl text-white/90 font-medium mb-12">
-                    We carry the risk. You get the estimates.
+                <p className="text-xl text-white/90 font-medium mb-4">
+                    The program runs for 90 days. Your first 30 days are the performance checkpoint. If we have not hit 22 booked estimates by then, we extend your engagement at no additional cost — and we do not stop until the number is reached.
+                </p>
+
+                <p className="text-base text-white/70 mb-12">
+                    The risk is entirely ours. You capture the estimates.
                 </p>
 
                 <div className="max-w-2xl mx-auto bg-black/20 rounded-xl p-6 border border-white/20 backdrop-blur-sm">
                     <p className="text-white/90 text-sm leading-relaxed font-medium">
-                        A booked estimate means a scheduled appointment with a real homeowner or decision maker in your service area, with a confirmed time on your calendar.
+                        A "booked estimate" is a confirmed, calendar-scheduled appointment with a real homeowner or decision maker in your Houston service area. Not a click. Not a form fill. A real booking — with a name and a time on your calendar.
                     </p>
                 </div>
             </div>
